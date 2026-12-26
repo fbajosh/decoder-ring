@@ -1,0 +1,11 @@
+# Public artifacts are explicitly selected. Keep private data outside this tree.
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/CONTRIBUTING.md
+!/docs/
+!/docs/*.md
+!/examples/
+!/examples/synthetic.py
+!/examples/test_synthetic.py
